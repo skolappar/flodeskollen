@@ -30,7 +30,7 @@ const FEED = [
     why: 'Säger vem som bekräftar (polisen) och skriver öppet vad de inte vet. Försiktighet är ett gott tecken.' },
   { who: 'dagslaget_nyheterr', name: 'Dagsläget Nyheter', meta: 'sponsrad länk', text: 'Vi firar 50 år! De 100 första som klickar och fyller i kortnumret får en ny mobil helt gratis 🎉', likes: '2', ok: false,
     why: 'Titta på kontonamnet: en extra bokstav. Ett falskt konto som härmar ett känt namn, ett erbjudande som är för bra för att vara sant och en fråga om kortnummer – det är nätfiske.' },
-  { who: 'fotofantasi', name: 'FotoFantasi', meta: '9 tim', text: 'Norrskenet i natt över Åbyholm formade ett perfekt hjärta ❤️ Ingen filter!', pic: ['night', 'heart'], likes: '55 tn', ok: false,
+  { who: 'fotofantasi', name: 'FotoFantasi', meta: '9 tim', text: 'Norrskenet i natt över Åbyholm formade ett perfekt hjärta ❤️ Inget filter!', pic: ['night', 'heart'], likes: '55 tn', ok: false,
     why: 'Kontot lägger mest upp AI-bilder. Ingen annan i Åbyholm har en bild på hjärtat, och norrsken formar inte perfekta symboler. ”Inget filter” bevisar ingenting.' },
   { who: 'dagslaget', name: 'Dagsläget', badge: 'Debatt', meta: '4 tim', text: 'DEBATT: ”Mobilförbud på rasterna är fel väg” – skriver elevrådets ordförande i Åbyholm.', likes: '410', ok: true,
     why: 'Det är en åsikt – och den är tydligt märkt som debatt med namn på den som tycker. Det är helt i sin ordning, så länge du läser den som en åsikt.' },
